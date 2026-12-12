@@ -1,6 +1,8 @@
 # ズッペン リットリンク風ページ
 
 ズッペン（SUPPEN）のリンク集ページです。
+スマホサイズで作成してます
+
 
 - オンラインショップ (STORES): https://suppen.stores.jp/
 - Instagram: https://www.instagram.com/suppen_recipe/
