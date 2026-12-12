@@ -1,7 +1,9 @@
 # ズッペン リットリンク風ページ
 
-ズッペン（SUPPEN）のリンク集ページです。　　
+ズッペン（SUPPEN）のリンク集ページです。
 スマホサイズで作成してます
+
+- 最終更新日: 2026年12月12日
 
 - オンラインショップ (STORES): https://suppen.stores.jp/
 - Instagram: https://www.instagram.com/suppen_recipe/
